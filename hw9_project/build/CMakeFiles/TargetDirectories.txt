@@ -1,0 +1,3 @@
+/home/user/linux_2025-26/hw9_project/build/CMakeFiles/hw9.dir
+/home/user/linux_2025-26/hw9_project/build/CMakeFiles/edit_cache.dir
+/home/user/linux_2025-26/hw9_project/build/CMakeFiles/rebuild_cache.dir
