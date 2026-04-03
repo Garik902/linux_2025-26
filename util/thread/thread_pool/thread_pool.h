@@ -20,7 +20,7 @@ public:
                         auto task = tasks_.pop();
                         task();
                     } catch (...) {
-                        return; // queue was stopped, exit thread
+                        return;
                     }
                 }
             });
