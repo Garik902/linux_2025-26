@@ -1,0 +1,8 @@
+cmake-build-debug/
+cmake-build-release/
+build/
+*.o
+*.exe
+hw16_demo
+*.save
+*.swp
