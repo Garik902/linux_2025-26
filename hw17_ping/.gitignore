@@ -1,0 +1,8 @@
+# .gitignore
+build/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+*.cmake
+*.o
+hw17_ping
